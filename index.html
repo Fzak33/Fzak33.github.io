@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Faris Zakarneh · Flutter Developer</title>
+  <meta name="description" content="Faris Zakarneh, Flutter Developer in Amman, Jordan. 12 apps delivered, 3 live on Google Play. Flutter, Bloc/Cubit, Firebase and Node.js.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Faris Zakarneh · Flutter Developer">
+  <meta property="og:description" content="12 apps delivered, 3 live on Google Play. Flutter, Bloc/Cubit, Firebase and Node.js.">
+  <meta property="og:image" content="https://fzak33.github.io/assets/me-og.jpg">
+  <meta property="og:url" content="https://fzak33.github.io/">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Mono:wght@400;700&display=swap">
+  <link rel="preload" as="image" href="assets/me.webp">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <nav class="nav" aria-label="Sections">
+    <a href="#start" data-nav="start"><span class="nav-ico" aria-hidden="true"></span><span>START</span></a>
+    <a href="#levels" data-nav="levels"><span class="nav-ico" aria-hidden="true"></span><span>LEVELS</span></a>
+    <a href="#skills" data-nav="skills"><span class="nav-ico" aria-hidden="true"></span><span>SKILLS</span></a>
+    <a href="#score" data-nav="score"><span class="nav-ico" aria-hidden="true"></span><span>SCORE</span></a>
+    <a href="#coin" data-nav="coin"><span class="nav-ico" aria-hidden="true"></span><span>COIN</span></a>
+  </nav>
+
+  <main id="main">
+    <!-- 1. START SCREEN -->
+    <header id="start" class="section hero">
+      <p class="hud" aria-label="Player one, Faris. High score: 12 apps">
+        <span>1UP&nbsp;&nbsp;<span id="hud-name"></span></span>
+        <span><span id="hud-label"></span>&nbsp;&nbsp;<span class="hud-score" id="hud-score"></span></span>
+      </p>
+      <div class="hero-body">
+        <div class="photo-frame">
+          <img id="hero-photo" width="480" height="480" alt="" fetchpriority="high">
+        </div>
+        <div class="hero-text">
+          <h1 id="hero-name"></h1>
+          <p class="hero-role" id="hero-role"></p>
+          <p class="hero-loc" id="hero-loc"></p>
+          <a class="btn btn-start" href="#levels">PRESS START <span aria-hidden="true">▶</span></a>
+        </div>
+      </div>
+    </header>
+
+    <div class="dots" aria-hidden="true"><span class="chomper"></span></div>
+
+    <!-- 2. PLAYER STATS -->
+    <section id="stats" class="section" aria-labelledby="stats-title">
+      <h2 id="stats-title">PLAYER STATS</h2>
+      <div class="about" id="about"></div>
+      <ul class="stats" id="stat-list"></ul>
+    </section>
+
+    <div class="dots" aria-hidden="true"><span class="chomper"></span></div>
+
+    <!-- 3. LEVELS -->
+    <section id="levels" class="section" aria-labelledby="levels-title">
+      <h2 id="levels-title">LEVELS</h2>
+      <div class="levels" id="level-list"></div>
+    </section>
+
+    <div class="dots" aria-hidden="true"><span class="chomper"></span></div>
+
+    <!-- 4. POWER-UPS -->
+    <section id="skills" class="section" aria-labelledby="skills-title">
+      <h2 id="skills-title">POWER-UPS</h2>
+      <div class="powerups" id="skill-list"></div>
+    </section>
+
+    <div class="dots" aria-hidden="true"><span class="chomper"></span></div>
+
+    <!-- 5. HIGH SCORES -->
+    <section id="score" class="section" aria-labelledby="score-title">
+      <h2 id="score-title">HIGH SCORES</h2>
+      <h3 class="sub-title">EXPERIENCE</h3>
+      <ol class="scores" id="exp-list"></ol>
+      <h3 class="sub-title">EDUCATION</h3>
+      <ol class="scores" id="edu-list"></ol>
+    </section>
+
+    <div class="dots" aria-hidden="true"><span class="chomper"></span></div>
+
+    <!-- 6. INSERT COIN -->
+    <section id="coin" class="section" aria-labelledby="coin-title">
+      <h2 id="coin-title">INSERT COIN</h2>
+      <p class="coin-text">Hiring a Flutter developer? Let's talk.</p>
+      <div class="coin-links" id="coin-links"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="btn btn-ghost" href="#start">GAME OVER? CONTINUE <span aria-hidden="true">▶</span></a>
+    <p class="copy">© <span id="year"></span> Faris Zakarneh</p>
+  </footer>
+
+  <noscript><p class="noscript">This site needs JavaScript to show its content. Download the CV: <a href="assets/cv.pdf">cv.pdf</a></p></noscript>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+# local tooling
+.claude/
+node_modules/
+# never commit originals or private files
+*.png.orig
+*.env
