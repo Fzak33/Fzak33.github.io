@@ -42,7 +42,7 @@ window.PORTFOLIO = {
       ],
       links: {
         play: "https://play.google.com/store/apps/details?id=com.aqeeljo.aqeel",
-        appStore: "", // TODO: paste the App Store link for Aqeel
+        appStore: "https://apps.apple.com/jo/app/aqeel/id6832274532",
         source: ""    // Left empty on purpose: the code is private.
       }
     }
